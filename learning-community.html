@@ -127,6 +127,9 @@ h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
 #rv-dd{position:absolute;z-index:999;background:#fff;border:1px solid #e0e0e0;box-shadow:0 4px 16px rgba(0,0,0,.15);min-width:220px;padding:8px 0;font-family:'Public Sans',sans-serif}
 #rv-dd a{display:block;padding:12px 16px;font-size:14px;line-height:20px;color:#161616;text-decoration:none}
 #rv-dd a:hover,#rv-dd a:focus-visible{background:#f4f4f4}
+nav[aria-label="On this page"]{position:sticky;top:32px;align-self:flex-start}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <button type="button" id="rv-open" aria-haspopup="dialog">Review guide</button>
 <dialog id="rv" aria-labelledby="rv-title">
@@ -163,6 +166,19 @@ h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
     rb.addEventListener('click',function(e){e.stopPropagation();setOpen(dd.hidden);});
     document.addEventListener('click',function(e){if(!dd.contains(e.target))setOpen(false);});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!dd.hidden){setOpen(false);rb.focus();}});}
+  // Scrollspy: highlight the section in view
+  var sn=document.querySelector('nav[aria-label="On this page"]');
+  if(sn){var links=[].slice.call(sn.querySelectorAll('a[href^="#"]'));
+    var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+    secs.forEach(function(el){if(el)el.style.scrollMarginTop='32px'});
+    function mark(i){links.forEach(function(a,k){var on=k===i;
+      if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');
+      a.style.fontWeight=on?'600':'';a.style.color=on?'#161616':'#525252';
+      a.style.background=on?'#f4f4f4':'';a.style.boxShadow=on?'inset 3px 0 0 var(--acc)':'inset 1px 0 0 #e0e0e0';});}
+    function spy(){var i=0,y=window.innerHeight*0.3;
+      secs.forEach(function(el,k){if(el&&el.getBoundingClientRect().top<=y)i=k;});
+      if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)i=secs.length-1;mark(i);}
+    window.addEventListener('scroll',spy,{passive:true});spy();}
   var seen=false;try{seen=localStorage.getItem(KEY)==='1'}catch(e){}
   if(!seen)show();
 })();
