@@ -113,7 +113,7 @@ h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
 </div>
 <!-- Review guide: shown once per browser, reopen with the button -->
 <style>
-#rv-open{position:fixed;left:16px;bottom:16px;z-index:1000;min-height:40px;padding:0 14px;background:#161616;color:#fff;border:0;font:600 13px/1 'Public Sans',sans-serif;letter-spacing:.16px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#rv-open{position:fixed;right:16px;bottom:16px;z-index:1000;min-height:40px;padding:0 14px;background:#161616;color:#fff;border:0;font:600 13px/1 'Public Sans',sans-serif;letter-spacing:.16px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
 #rv-open:hover{background:#393939}
 #rv-open:focus-visible,#rv dialog :focus-visible{outline:2px solid #1f3f8f;outline-offset:2px}
 #rv{max-width:560px;width:calc(100% - 32px);border:0;padding:0;font-family:'Public Sans',sans-serif;color:#161616;box-shadow:0 8px 32px rgba(0,0,0,.3)}
@@ -131,6 +131,9 @@ h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
 #rv details li{margin:0 0 4px}
 #rv .rv-go{min-height:48px;padding:0 24px;background:#161616;color:#fff;border:0;font:inherit;font-size:14px;letter-spacing:.16px;cursor:pointer}
 #rv .rv-go:hover{background:#393939}
+#rv-dd{position:absolute;z-index:999;background:#fff;border:1px solid #e0e0e0;box-shadow:0 4px 16px rgba(0,0,0,.15);min-width:220px;padding:8px 0;font-family:'Public Sans',sans-serif}
+#rv-dd a{display:block;padding:12px 16px;font-size:14px;line-height:20px;color:#161616;text-decoration:none}
+#rv-dd a:hover,#rv-dd a:focus-visible{background:#f4f4f4}
 </style>
 <button type="button" id="rv-open" aria-haspopup="dialog">Review guide</button>
 <dialog id="rv" aria-labelledby="rv-title">
@@ -157,6 +160,16 @@ h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
   d.addEventListener('click',function(e){if(e.target===d)hide();});
   document.getElementById('rv-close').addEventListener('click',hide);
   opener.addEventListener('click',show);
+  // Resources dropdown in the header
+  var rb=[].find.call(document.querySelectorAll('header button'),function(b){return /Resources/.test(b.textContent)});
+  if(rb){var dd=document.createElement('div');dd.id='rv-dd';dd.hidden=true;
+    dd.innerHTML='<a href="key-findings.html">Key Findings</a><a href="state-data.html">State Data</a><a href="report.html">Report</a><a href="strategies.html">Strategies in Use</a>';
+    document.body.appendChild(dd);
+    function place(){var r=rb.getBoundingClientRect();dd.style.left=(r.left+window.scrollX)+'px';dd.style.top=(r.bottom+window.scrollY)+'px';}
+    function setOpen(o){dd.hidden=!o;rb.setAttribute('aria-expanded',o?'true':'false');if(o)place();}
+    rb.addEventListener('click',function(e){e.stopPropagation();setOpen(dd.hidden);});
+    document.addEventListener('click',function(e){if(!dd.contains(e.target))setOpen(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!dd.hidden){setOpen(false);rb.focus();}});}
   var seen=false;try{seen=localStorage.getItem(KEY)==='1'}catch(e){}
   if(!seen)show();
 })();
