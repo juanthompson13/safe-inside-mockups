@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>State Data · Safe Inside mockup</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<style>
+:root{--acc:#1f3f8f}
+body{margin:0;font-family:'Public Sans',sans-serif;color:#161616;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:#161616}a:hover{color:#525252}
+h1,h2,h3,h4,h5,h6,p,ul,ol,figure,blockquote,dl,dd{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:48px;padding:0 16px;font-size:14px;line-height:18px;letter-spacing:.16px;text-decoration:none;box-sizing:border-box;border:1px solid transparent;font-family:inherit;cursor:pointer;min-height:48px;background:none}
+.btn-p{background:#161616;color:#fff}.btn-p:hover{background:#393939;color:#fff}
+.btn-t{border-color:#161616;color:#161616}.btn-t:hover{background:#161616;color:#fff}
+.btn-g{gap:8px;color:#161616}.btn-g:hover{background:#e8e8e8;color:#161616}
+.btn-w{background:#fff;color:#161616}.btn-w:hover{background:#e8e8e8;color:#161616}
+.g12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.nav a{text-decoration:none}
+.fld input,.fld select{height:48px;border:0;border-bottom:1px solid #8d8d8d;background:#f4f4f4;padding:0 16px;font:inherit;font-size:14px;color:#161616}
+@media (max-width:800px){.g12>*{grid-column:1/-1!important}.wrap{padding:0 20px}.nav-links{display:none!important}.nav-menu{display:inline-flex!important}.hide-sm{display:none!important}}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:100vh;display:flex;flex-direction:column">
+<header class="nav" style="border-bottom:1px solid #e0e0e0;background:#fff">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:32px;min-height:72px">
+<a href="index.html" aria-label="Safe Inside home" style="display:inline-block;text-decoration:none"><div data-picture-slot="contain" style="width:140px;height:32px;background:#e0e0e0;display:flex;align-items:center;justify-content:center;"></div></a>
+<nav aria-label="Main" class="nav-links" style="display:flex;align-items:center;gap:28px;font-size:14px;line-height:20px"><a href="work-with-us.html" style="display:inline-flex;align-items:center;height:72px;">Work with us</a><a href="field-notes.html" style="display:inline-flex;align-items:center;height:72px;">Field Notes</a><button type="button" aria-expanded="false" style="display:inline-flex;align-items:center;gap:4px;background:none;border:0;font:inherit;font-size:14px;line-height:20px;color:#161616;cursor:pointer;padding:0;height:72px;font-weight:600;box-shadow:inset 0 -3px 0 var(--acc)">Resources<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6l4 4 4-4"></path></svg></button><a href="learning-community.html" style="display:inline-flex;align-items:center;height:72px;">Learning Community</a><a href="about.html" style="display:inline-flex;align-items:center;height:72px;">About</a></nav>
+<div style="display:flex;align-items:center;gap:8px"><a href="field-notes.html#subscribe" class="btn btn-p" style="min-height:40px">Subscribe</a><button type="button" class="btn btn-g nav-menu" aria-label="Open menu" style="display:none;min-height:40px;padding:0 10px"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"></path></svg></button></div>
+</div>
+</header>
+<main style="flex:1 0 auto">
+<section class="wrap" style="padding-top:96px;padding-bottom:64px">
+<div class="g12" style="row-gap:24px;align-items:end">
+<div style="grid-column:span 7;display:flex;flex-direction:column;gap:24px">
+<p style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#525252">Resources · State data</p>
+<h1 style="font-size:clamp(48px,6.2vw,88px);line-height:1.09;font-weight:500;letter-spacing:-0.02em">State data</h1>
+<p style="font-size:24px;line-height:34px;color:#393939">See highlights on staffing, turnover, and overtime in 28 states.</p>
+</div>
+<form style="grid-column:9 / span 4;display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap">
+<label class="fld" style="flex:1 1 200px;display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:16px;color:#525252">Choose a state<select><option>Select</option><option>Alaska</option><option>Arizona</option><option>Colorado</option><option>Connecticut</option><option>Florida</option><option>Georgia</option><option>Idaho</option><option>Kansas</option><option>Louisiana</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Dakota</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Wisconsin</option><option>Wyoming</option></select></label>
+<a href="state-page-example.html" class="btn btn-p">Go<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a>
+</form>
+</div>
+</section>
+<section class="wrap" style="padding-bottom:96px" aria-label="All 28 states">
+<ul style="list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:40px;border-bottom:1px solid #e0e0e0"><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Alaska<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Arizona<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Colorado<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Connecticut<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Florida<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Georgia<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Idaho<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Kansas<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Louisiana<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Maryland<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Massachusetts<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Michigan<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Minnesota<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Nebraska<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Nevada<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">New Hampshire<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">New Jersey<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">New Mexico<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">New York<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">North Dakota<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Oklahoma<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Oregon<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Pennsylvania<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Texas<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Utah<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Vermont<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Wisconsin<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li><li><a href="state-page-example.html" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:0 16px;border-top:1px solid #e0e0e0;text-decoration:none;font-size:16px">Wyoming<span aria-hidden="true" style="color:#8d8d8d">→</span></a></li></ul>
+</section>
+<section style="background:#f4f4f4;padding:80px 0">
+<div class="wrap g12" style="row-gap:32px">
+<div style="grid-column:span 5;display:flex;flex-direction:column;gap:16px"><h2 style="font-size:28px;line-height:34px;font-weight:500;letter-spacing:-0.005em">Don’t see your state?</h2><p style="font-size:16px;line-height:26px">We looked at all 50 states. These 28 had enough public data to build a profile.</p><p style="border:1px dashed #da1e28;color:#da1e28;padding:12px 16px;font-size:14px;line-height:22px">Gap: what should leaders from the other 22 states do?</p><div><a href="work-with-us.html" class="btn btn-t">Work with us<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div></div>
+<div style="grid-column:7 / span 6;display:flex;flex-direction:column;gap:16px"><h2 style="font-size:28px;line-height:34px;font-weight:500;letter-spacing:-0.005em">How to read this data</h2><p style="font-size:16px;line-height:26px">We built these highlights from public state reports and records obtained through public information requests. States define and report these measures in different ways. Use this data to understand broad state and national trends, not to rank or compare states.</p></div>
+</div>
+</section>
+<section class="wrap" style="padding-top:96px;padding-bottom:112px">
+<div class="g12" style="row-gap:48px">
+<div style="grid-column:span 5;display:flex;flex-direction:column;gap:16px"><h2 style="font-size:28px;line-height:34px;font-weight:500;letter-spacing:-0.005em">Why this data matters</h2><p style="font-size:20px;line-height:30px;color:#393939">Each of these numbers shows how the corrections system is working in this state. Staffing levels, turnover, and overtime shape the daily lives of corrections staff and incarcerated people.</p></div>
+<div style="grid-column:7 / span 6;display:flex;flex-direction:column;gap:16px"><h2 style="font-size:28px;line-height:34px;font-weight:500;letter-spacing:-0.005em">What more data could tell us</h2><p style="font-size:16px;line-height:26px">The measures shown here are only a start. With more reliable data, corrections leaders could track changes over time and answer questions like these:</p><ul style="padding-left:24px;display:flex;flex-direction:column;gap:8px"><li style="font-size:18px;line-height:30px">How many corrections officer positions are open, and how has that changed over time?</li><li style="font-size:18px;line-height:30px">How long do new hires stay? How does that compare to past groups of new hires?</li><li style="font-size:18px;line-height:30px">Why do employees leave, and do the reasons differ by facility or role?</li><li style="font-size:18px;line-height:30px">How much does the agency spend on overtime, and which facilities use the most?</li><li style="font-size:18px;line-height:30px">How long does it take to fill an open position? How many recruits finish training and stay at least one year?</li></ul><p style="font-size:16px;line-height:26px">Better data helps leaders see where risks are growing and which strategies lead to lasting improvement.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;padding-top:56px"><a href="#" class="btn btn-t">Download Appendix A: State Corrections Workforce Profiles<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"></path></svg></a><a href="work-with-us.html#get-started" class="btn btn-p">Start the Data and Workforce Assessment<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></a></div>
+</section>
+</main>
+<footer style="background:#161616;color:#f4f4f4">
+<section class="wrap" style="padding-top:80px;padding-bottom:64px;border-bottom:1px solid #393939">
+<div class="g12" style="row-gap:32px;align-items:end">
+<div style="grid-column:span 5;display:flex;flex-direction:column;gap:12px">
+<h2 style="font-size:28px;line-height:34px;font-weight:500;letter-spacing:-0.005em;color:#fff">Stay updated</h2>
+<p style="font-size:16px;line-height:26px;color:#c6c6c6">Get new findings, reports, and Field Notes from Safe Inside.</p>
+</div>
+<form style="grid-column:7 / span 6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px">
+<label class="fld" style="display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:16px;color:#c6c6c6">Name<input type="text" autocomplete="name"></label>
+<label class="fld" style="display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:16px;color:#c6c6c6">Email address<input type="email" autocomplete="email"></label>
+<label class="fld" style="display:flex;flex-direction:column;gap:8px;font-size:12px;line-height:16px;color:#c6c6c6">Organization<input type="text" autocomplete="organization"></label>
+<div style="display:flex;align-items:flex-end"><button type="button" class="btn btn-w" style="width:100%">Sign up<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg></button></div>
+</form>
+</div>
+</section>
+<section class="wrap" style="padding-top:64px;padding-bottom:56px">
+<div class="g12" style="row-gap:40px">
+<div style="grid-column:span 3"><a href="index.html" aria-label="Safe Inside home" style="display:inline-block;text-decoration:none"><div data-picture-slot="contain" style="width:140px;height:32px;background:#393939;display:flex;align-items:center;justify-content:center;"></div></a></div>
+<div style="grid-column:span 2;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:20px"><h2 style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#525252">Explore</h2><ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px"><li><a href="key-findings.html" style="text-decoration:none">Key Findings</a></li><li><a href="report.html" style="text-decoration:none">Report</a></li><li><a href="state-data.html" style="text-decoration:none">State Data</a></li><li><a href="strategies.html" style="text-decoration:none">Strategies in Use</a></li><li><a href="field-notes.html" style="text-decoration:none">Field Notes</a></li><li><a href="learning-community.html" style="text-decoration:none">Learning Community</a></li></ul></div>
+<div style="grid-column:span 2;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:20px"><h2 style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#525252">About</h2><ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px"><li><a href="about.html" style="text-decoration:none">About Safe Inside</a></li><li><a href="work-with-us.html" style="text-decoration:none">Work with us</a></li><li><a href="work-with-us.html#improved-data" style="text-decoration:none">How we partner with states</a></li><li><a href="work-with-us.html#get-started" style="text-decoration:none">Contact us</a></li></ul></div>
+<div style="grid-column:span 2;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:20px"><h2 style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#525252">Follow</h2><ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:12px"><li><a href="https://substack.com/@safeinside" style="text-decoration:none">Substack</a></li><li><a href="https://www.linkedin.com/company/safe-inside-project" style="text-decoration:none">LinkedIn</a></li></ul></div>
+<div style="grid-column:span 3;display:flex;flex-direction:column;gap:12px"><h2 style="font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#525252;color:#c6c6c6">Funding</h2>
+<p style="font-size:12px;line-height:18px;color:#c6c6c6">This project is supported by Grant No. 15PBJA-23-GK-05377-MUMU awarded by the Bureau of Justice Assistance. The Bureau of Justice Assistance is a component of the U.S. Department of Justice’s Office of Justice Programs, which also includes the Bureau of Justice Statistics, the National Institute of Justice, the Office of Juvenile Justice and Delinquency Prevention, the Office for Victims of Crime, and the SMART Office. Points of view or opinions in this document are those of the authors and do not necessarily represent the official position or policies of the U.S. Department of Justice.</p>
+<p style="font-size:12px;line-height:18px;color:#c6c6c6">Arnold Ventures provides additional support for Safe Inside, which is conducted in partnership with the Correctional Leaders Association.</p></div>
+</div>
+</section>
+</footer>
+</div>
+<!-- Review guide: shown once per browser, reopen with the button -->
+<style>
+#rv-open{position:fixed;left:16px;bottom:16px;z-index:1000;min-height:40px;padding:0 14px;background:#161616;color:#fff;border:0;font:600 13px/1 'Public Sans',sans-serif;letter-spacing:.16px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#rv-open:hover{background:#393939}
+#rv-open:focus-visible,#rv dialog :focus-visible{outline:2px solid #1f3f8f;outline-offset:2px}
+#rv{max-width:560px;width:calc(100% - 32px);border:0;padding:0;font-family:'Public Sans',sans-serif;color:#161616;box-shadow:0 8px 32px rgba(0,0,0,.3)}
+#rv::backdrop{background:rgba(22,22,22,.6)}
+#rv .rv-in{padding:32px}
+#rv h2{font-size:24px;line-height:32px;font-weight:600;margin:0 0 16px}
+#rv p{font-size:16px;line-height:24px;margin:0 0 16px}
+#rv .rv-key{display:flex;flex-direction:column;gap:12px;margin:0 0 20px;padding:0;list-style:none}
+#rv .rv-key li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:24px}
+#rv .rv-sw{flex:none;width:20px;height:20px;margin-top:2px;border:2px dashed}
+#rv .rv-desk{background:#f4f4f4;border-left:3px solid #1f3f8f;padding:12px 16px;font-size:16px;line-height:24px;margin:0 0 20px}
+#rv details{margin:0 0 24px;font-size:14px;line-height:20px}
+#rv summary{cursor:pointer;font-weight:600}
+#rv details ul{margin:8px 0 0;padding-left:20px;columns:2;column-gap:24px}
+#rv details li{margin:0 0 4px}
+#rv .rv-go{min-height:48px;padding:0 24px;background:#161616;color:#fff;border:0;font:inherit;font-size:14px;letter-spacing:.16px;cursor:pointer}
+#rv .rv-go:hover{background:#393939}
+</style>
+<button type="button" id="rv-open" aria-haspopup="dialog">Review guide</button>
+<dialog id="rv" aria-labelledby="rv-title">
+<div class="rv-in">
+<h2 id="rv-title">Welcome to the Safe Inside site mockup</h2>
+<p>This is a clickable draft of the redesigned site. It shows layout and content, not final visuals. Grey boxes stand in for images and charts.</p>
+<ul class="rv-key">
+<li><span class="rv-sw" style="border-color:#da1e28" aria-hidden="true"></span><span><strong style="color:#da1e28">Red text notes are for Angie and Monica.</strong> They mark missing content, open questions and data to check.</span></li>
+<li><span class="rv-sw" style="border-color:#1f3f8f" aria-hidden="true"></span><span><strong style="color:#1f3f8f">Blue text notes are for Juan.</strong> They are build notes for the website. You can skip them.</span></li>
+</ul>
+<p class="rv-desk"><strong>Please review on a desktop or laptop, not a phone.</strong> The mockup is set up for a wide screen.</p>
+<p id="rv-small" class="rv-desk" hidden style="border-left-color:#da1e28">Your screen looks small right now. Some layouts will look wrong until you open this link on a computer.</p>
+<details><summary>All pages in the mockup</summary><ul><li><a href="index.html">Home</a></li><li><a href="work-with-us.html">Work with us</a></li><li><a href="field-notes.html">Field Notes</a></li><li><a href="field-note-example.html">Field Note (CMS example)</a></li><li><a href="learning-community.html">Learning Community</a></li><li><a href="about.html">About</a></li><li><a href="key-findings.html">Key Findings</a></li><li><a href="report.html">Report</a></li><li><a href="state-data.html">State Data</a></li><li><a href="state-page-example.html">State page (CMS example: Alaska)</a></li><li><a href="strategies.html">Strategies in Use</a></li><li><a href="menu-and-footer.html">Menu and footer</a></li></ul></details>
+<button type="button" class="rv-go" id="rv-close">Start reviewing</button>
+</div>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('rv'),KEY='si-mockup-guide-seen';
+  var opener=document.getElementById('rv-open');
+  function show(){document.getElementById('rv-small').hidden=window.innerWidth>=1024;if(!d.open)d.showModal();document.getElementById('rv-close').focus();}
+  function hide(){d.close();}
+  d.addEventListener('close',function(){try{localStorage.setItem(KEY,'1')}catch(e){}});
+  d.addEventListener('click',function(e){if(e.target===d)hide();});
+  document.getElementById('rv-close').addEventListener('click',hide);
+  opener.addEventListener('click',show);
+  var seen=false;try{seen=localStorage.getItem(KEY)==='1'}catch(e){}
+  if(!seen)show();
+})();
+</script>
+
+</body>
+</html>
